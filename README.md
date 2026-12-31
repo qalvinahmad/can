@@ -80,9 +80,16 @@ from Unsplash.</sub>
 - **Maps:** OpenStreetMap
 - **Delivery:** Vercel, GitHub Actions CI
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code is kept in private repositories. This repository is a public showcase.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
 
 ## Author
 
